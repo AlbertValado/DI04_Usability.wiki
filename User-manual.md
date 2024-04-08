@@ -170,12 +170,52 @@ Una vez ya añadida la puntuación y el comentario le podemos dar al botón de `
 
 Para poder visualizar el video de un Intento primero debes cargar a los usuarios, para eso pulsaremos el botón de `Get all users` y selecciona al usuario del intento que quieres visualizar.
 
-Al seleccionarlo te aparecera en el panel de intentos por usuario
+Al seleccionarlo te aparecerá en el panel de intentos por usuario, los intentos del usuario el cual quieres visualizar un intento:
 
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/0b239460-b10c-4d17-bbf0-9987e1a47e57)
+
+<br />
+
+Selecciona el intento que te interese ver de ese usuario y una vez seleccionado el video comenzara a reproducirse:
+
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/30931ea3-b6aa-4e16-95f4-ad3b23ed162c)
+
+<br />
+
+Si no cargase el video puedes usar el botón `Load Video` para  cargar el video y poder visualizarlo. 
+
+Luego también con el `botón de Pause` puedes parar el video, tras hacer esto el video se pausara y el botón cambiara al ´botón de Resume` que al pulsarlo reanudara el reproducción del video.
 
 ### **3. Revalorar la valoración de un intento.**
 
+Para revalorar un intento hay que seleccionar un intento ya valorado, esto puedes hacerlo eligiendo un intento que no figure en la lista de intentos pendientes de valoración o bien observando si el intento al seleccionarlo tiene los botones de `Edit` o `Delete`:
+
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/59259efe-38a7-4a06-b823-326e8bf8cd94)
+
+<br /> 
+
+Una vez tenemos seleccionado el intento que queremos modificar su valoración hacemos click en en el `botón de Edit` y saldrá una ventana con la que podrás modificar nuestra valoración de ese intento.
+
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/5e5a803e-d10a-4e7b-8478-4ca6c477b6a0)
+
+<br /> 
+
+Igual que a la hora de valorar un intento la barra servirá para asignarle la puntuación al intento y la sección de comentarios para comentar algo en relación al intento, una vez este todo correcto se le dara al `botón de update` el cual tras haber actualizado el intento aparecera esta vetana confirmando que el intento a sido actualizado: 
+
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/e4da4e97-1889-47cc-8472-8795be1ee5fd)
+
+<br />
+
 ### **4. Eliminar la valoración.**
+
+Si quieres eliminar un intento lo que debes de hacer es seleccionar un intento ya valorado que como bien ya sabes lo podemos encontrar si no figura en la lista de intentos pendientes de valoración o si al seleccionarlo este tiene los botones de `Edit` o `Delete`.
+
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/13b743e1-b3b6-4f0d-8281-9f8304586d9c)
+
+<br />
+
+Una ves hayas seleccionado un intento con valoración pulsa el `botón de Delete` para eliminar su valoración, tras hacer esto los botones de `Edit` y `Delete` desaparecerán y en su lugar aparecera el `botón de Review` indicando que la valoración a sido eliminada.
+
 
 ***
 
