@@ -18,9 +18,15 @@
 
 
 1. Objetivo y función del programa.
+
 2. Antes de empezar.
+
 3. Empezando con el programa.
-4. Funciones básicas del programa.
+
+4. Interfaz principal del programa.
+
+5. Funcionalidades básicas del programa.
+
 <br />
 <br />
 
@@ -92,11 +98,76 @@ Y te llevara a la pagina principal del programa:
 
 <br />
 
-![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/2743f0f6-9574-46a5-9a50-73f4a9f0fd3e)
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/fa275de0-9fa6-4a77-bdc4-268fbb4e4a22)
+
+<br />
+
+## **4. Interfaz principal del programa.**
+
+<br />
+
+Al abrir el programa podemos ver la siguiente interfaz:
+
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/77d9e445-befc-430a-8574-fd354deef0b2)
+
+Los elementos que componen esta interfaz son los siguientes:
+
+1. **Visualizador de videos:** Aquí veras los videos de los intentos que los usuarios han enviado.
+
+2. **Configuración del programa:** Veras dos opciones: File es una forma de salir del programa y help te dará información acerca del programa.
+
+3. **Controles de video:** Estos botones te permitirán tanto reproducir como pausar los videos y cargarlos.
+
+4. **Nombre del video:** En este panel podrás ver el nombre que tiene el archivo del video que se esta reproduciendo.
+
+5. **Panel de intentos por usuario:** En este panel al seleccionar un usuario podrás ver cada intento de este y seleccionarlo haciendo doble click.
+
+6. **Botones de intentos pendientes y de usuarios:** Al pulsar uno u otro podrás ver los usuarios o los intentos pendientes de valoración panel vacío _(Ver número 7)_.
+
+7. **Panel de selección:** En este panel se cargaran los usuarios o los intentos pendientes por valorar si se pulsa un botón u otro _(Ver número 6)_. 
+Si haces doble click sobre uno de estos podrás seleccionar el intento o usuario con el cual que quieres interactuar. 
+Podrás ver también que aparecerán unos botones adicionales al seleccionar un intento evaluado: Uno que pone edit para modificar una valoración y revalorarla y otro que pone delete para eliminarla.
+Si por el contrario seleccionas un intento pendiente de valoración aparecerá un botón que te permitirá valorar ese intento.
+
+8. **Botón de Logout:** Al pulsar este botón podrás cerrar la sesión del usuario con el que hayas entrado y te devolverá al login.
+
+9. **Panel de información:** En este panel se mostrara todos los datos de aquello que has seleccionado, ya sea un usuario o un intento.
+
+10. **Botones de configuración de la ventana:** Estos botones te permitirán controlar la ventana: maximizar, minimizar y cerrarla.
+
+***
+
+
+## **5. Funcionalidades básicas del programa.**
+
+En esta sección podrás conocer todas las funcionalidades que podrás realizar con este programa:
+
+# **1. Evaluar un intento pendiente de valoración**
+
+Para ello primero tendrás que pulsar el bóton `Get Attempts Pending Review`.
+
+Veras que una vez pulsado cargaran los intentos que no tienen valoración tal y como se muestra en la imagen:
+
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/a4154a75-fd0c-4755-bc63-d56fe3b81bfe)
+
+Una vez tengas los intentos selecciona el que quieres evaluar haciendo doble click sobre este y aparecera un bóton que pone `Review`.:
+
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/0048606b-f331-4ae9-a370-39855136cc7d)
+
+Al pulsar el botón `Review`aparecera una ventana la cual podrás evaluar el intento seleccionado:
+
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/1898f9ea-df34-4d2a-bb84-67540eab0f68)
+
+Dentro de esta ventana hay una barra que podrás mover en función de la puntuación que le quieras dar al intento. Más adelante a la derecha más puntuación y más atrás a la izquierda menos.
+
+Luego hay una sección de para comentarios en la que podrás añadir un comentario sobre el intento que estas evaluando ya sea para comentarle algo al usuario que este fallando o para felicitarle por haberlo hecho genial. 
+
+Una vez ya añadida la puntuación y el comentario le podemos dar al botón de `Review` de la `ventana de evaluación` para registrar correctamente la valoración que le hemos asignado a ese intento. Tras lo cual nos aparecera este dialogo indicandonos que el intento ha sido valorado: 
+
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/e85e2439-73a8-4eb8-aa11-bd942cb9b4b2)
 
 
 
- 
 
 
 
