@@ -142,19 +142,19 @@ Si por el contrario seleccionas un intento pendiente de valoración aparecerá u
 
 En esta sección podrás conocer todas las funcionalidades que podrás realizar con este programa:
 
-# **1. Evaluar un intento pendiente de valoración**
+### **1. Evaluar un intento pendiente de valoración**
 
-Para ello primero tendrás que pulsar el bóton `Get Attempts Pending Review`.
+Para ello primero tendrás que pulsar el botón `Get Attempts Pending Review`.
 
 Veras que una vez pulsado cargaran los intentos que no tienen valoración tal y como se muestra en la imagen:
 
 ![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/a4154a75-fd0c-4755-bc63-d56fe3b81bfe)
 
-Una vez tengas los intentos selecciona el que quieres evaluar haciendo doble click sobre este y aparecera un bóton que pone `Review`.:
+Una vez tengas los intentos selecciona el que quieres evaluar haciendo doble click sobre este y aparece un botón que pone `Review`.:
 
 ![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/0048606b-f331-4ae9-a370-39855136cc7d)
 
-Al pulsar el botón `Review`aparecera una ventana la cual podrás evaluar el intento seleccionado:
+Al pulsar el botón `Review` aparecerá una ventana la cual podrás evaluar el intento seleccionado:
 
 ![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/1898f9ea-df34-4d2a-bb84-67540eab0f68)
 
@@ -162,9 +162,25 @@ Dentro de esta ventana hay una barra que podrás mover en función de la puntuac
 
 Luego hay una sección de para comentarios en la que podrás añadir un comentario sobre el intento que estas evaluando ya sea para comentarle algo al usuario que este fallando o para felicitarle por haberlo hecho genial. 
 
-Una vez ya añadida la puntuación y el comentario le podemos dar al botón de `Review` de la `ventana de evaluación` para registrar correctamente la valoración que le hemos asignado a ese intento. Tras lo cual nos aparecera este dialogo indicandonos que el intento ha sido valorado: 
+Una vez ya añadida la puntuación y el comentario le podemos dar al botón de `Review` de la `ventana de evaluación` para registrar correctamente la valoración que le hemos asignado a ese intento. Tras lo cual nos aparece este dialogo indicándonos que el intento ha sido valorado: 
 
 ![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/e85e2439-73a8-4eb8-aa11-bd942cb9b4b2)
+
+### **2. Ver un video de un intento**
+
+Para poder visualizar el video de un Intento primero debes cargar a los usuarios, para eso pulsaremos el botón de `Get all users` y selecciona al usuario del intento que quieres visualizar.
+
+Al seleccionarlo te aparecera en el panel de intentos por usuario
+
+
+### **3. Revalorar la valoración de un intento.**
+
+### **4. Eliminar la valoración.**
+
+***
+
+## **5. Preguntas frecuentes**
+
 
 
 
