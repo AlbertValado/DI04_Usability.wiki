@@ -178,7 +178,7 @@ Al seleccionarlo te aparecerá en el panel de intentos por usuario, los intentos
 
 Selecciona el intento que te interese ver de ese usuario y una vez seleccionado el video comenzara a reproducirse:
 
-![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/30931ea3-b6aa-4e16-95f4-ad3b23ed162c)
+![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/533e1f7a-ee20-4260-bce3-a0b4a1d442ba)
 
 <br />
 
