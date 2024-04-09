@@ -17,25 +17,38 @@
 ## **CONTENIDO**
 
 
-1. Objetivo y función del programa.
+2. Objetivo y función del programa
 
-2. Antes de empezar.
+3. Antes de empezar.
 
-3. Empezando con el programa.
+4. Empezando con el programa.
 
-4. Interfaz principal del programa.
+5. Interfaz principal del programa.
 
-5. Funcionalidades básicas del programa.
+6. Funcionalidades básicas del programa.
+
+7.
 
 <br />
 <br />
 
 ***
 
-
-## **1. OBJETIVO Y FUNCIÓN DEL PROGRAMA**
+## **1. SOBRE ESTE MANUAL DE USUARIO**
 
 <br />
+
+Esto que estas leyendo es un manual de usuario, es una guia la cual te ayudara a familiarizarte con el programa de `Valado FitnessHack` y saber todo  lo que puedes realizar a la hora de utilizarlo y todas las funciones del programa.
+
+<br />
+
+***
+
+
+## **2. OBJETIVO Y FUNCIÓN DEL PROGRAMA**
+
+<br />
+
 El programa consiste en una aplicación para instructores con el objetivo de poder valorar los intentos de ejercicio que los alumnos envían a través de su aplicación, revisar los videos de estos ejercicios y darles una valoración. 
 Además de eso el programa guardara los intentos evaluados de cada alumno pudiendo el instructor tanto poder revalorar la review nuevamente de un intento ya valorado de un alumno, como eliminar dicha review o visualizar nuevamente el video de ese intento.
 <br />
@@ -44,14 +57,13 @@ Además de eso el programa guardara los intentos evaluados de cada alumno pudien
 ***
 
 
-## **2. ANTES DE EMPEZAR**
+## **3. ANTES DE EMPEZAR**
 
 <br />
 Requisitos mínimos:
-<br />
-<br />
 
 * Conexión a internet para poder acceder a los intentos de los usuarios.
+
 * Resolución de pantalla mínima de 1024 x 768.
 
 <br />
@@ -60,7 +72,7 @@ Requisitos mínimos:
 
 ***
 
-## **3. EMPEZANDO CON EL PROGRAMA**
+## **4. EMPEZANDO CON EL PROGRAMA**
 
 <br />
 
@@ -102,13 +114,17 @@ Y te llevara a la pagina principal del programa:
 
 <br />
 
-## **4. Interfaz principal del programa.**
+***
+
+## **5. Interfaz principal del programa.**
 
 <br />
 
 Al abrir el programa podemos ver la siguiente interfaz:
 
 ![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/77d9e445-befc-430a-8574-fd354deef0b2)
+
+<br />
 
 Los elementos que componen esta interfaz son los siguientes:
 
@@ -135,14 +151,18 @@ Si por el contrario seleccionas un intento pendiente de valoración aparecerá u
 
 10. **Botones de configuración de la ventana:** Estos botones te permitirán controlar la ventana: maximizar, minimizar y cerrarla.
 
+<br />
+
 ***
 
 
-## **5. Funcionalidades básicas del programa.**
+## **6. Funcionalidades básicas del programa.**
 
 En esta sección podrás conocer todas las funcionalidades que podrás realizar con este programa:
 
-### **1. Evaluar un intento pendiente de valoración**
+<br />
+
+### **6.1 Evaluar un intento pendiente de valoración**
 
 Para ello primero tendrás que pulsar el botón `Get Attempts Pending Review`.
 
@@ -150,13 +170,19 @@ Veras que una vez pulsado cargaran los intentos que no tienen valoración tal y 
 
 ![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/a4154a75-fd0c-4755-bc63-d56fe3b81bfe)
 
+<br />
+
 Una vez tengas los intentos selecciona el que quieres evaluar haciendo doble click sobre este y aparece un botón que pone `Review`.:
 
 ![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/0048606b-f331-4ae9-a370-39855136cc7d)
 
+<br />
+
 Al pulsar el botón `Review` aparecerá una ventana la cual podrás evaluar el intento seleccionado:
 
 ![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/1898f9ea-df34-4d2a-bb84-67540eab0f68)
+
+<br />
 
 Dentro de esta ventana hay una barra que podrás mover en función de la puntuación que le quieras dar al intento. Más adelante a la derecha más puntuación y más atrás a la izquierda menos.
 
@@ -166,7 +192,9 @@ Una vez ya añadida la puntuación y el comentario le podemos dar al botón de `
 
 ![image](https://github.com/AlbertValado/DI04_Usability/assets/148801600/e85e2439-73a8-4eb8-aa11-bd942cb9b4b2)
 
-### **2. Ver un video de un intento**
+<br />
+
+### **6.2. Ver un video de un intento**
 
 Para poder visualizar el video de un Intento primero debes cargar a los usuarios, para eso pulsaremos el botón de `Get all users` y selecciona al usuario del intento que quieres visualizar.
 
@@ -186,7 +214,9 @@ Si no cargase el video puedes usar el botón `Load Video` para  cargar el video 
 
 Luego también con el `botón de Pause` puedes parar el video, tras hacer esto el video se pausara y el botón cambiara al ´botón de Resume` que al pulsarlo reanudara el reproducción del video.
 
-### **3. Revalorar la valoración de un intento.**
+<br />
+
+### **6.3. Revalorar la valoración de un intento.**
 
 Para revalorar un intento hay que seleccionar un intento ya valorado, esto puedes hacerlo eligiendo un intento que no figure en la lista de intentos pendientes de valoración o bien observando si el intento al seleccionarlo tiene los botones de `Edit` o `Delete`:
 
@@ -206,7 +236,7 @@ Igual que a la hora de valorar un intento la barra servirá para asignarle la pu
 
 <br />
 
-### **4. Eliminar la valoración.**
+### **6.4. Eliminar la valoración.**
 
 Si quieres eliminar un intento lo que debes de hacer es seleccionar un intento ya valorado que como bien ya sabes lo podemos encontrar si no figura en la lista de intentos pendientes de valoración o si al seleccionarlo este tiene los botones de `Edit` o `Delete`.
 
@@ -214,12 +244,17 @@ Si quieres eliminar un intento lo que debes de hacer es seleccionar un intento y
 
 <br />
 
-Una ves hayas seleccionado un intento con valoración pulsa el `botón de Delete` para eliminar su valoración, tras hacer esto los botones de `Edit` y `Delete` desaparecerán y en su lugar aparecera el `botón de Review` indicando que la valoración a sido eliminada.
+Una vez hayas seleccionado un intento con valoración pulsa el `botón de Delete` para eliminar su valoración, tras hacer esto los botones de `Edit` y `Delete` desaparecerán y en su lugar aparecera el `botón de Review` indicando que la valoración a sido eliminada.
 
+<br />
 
 ***
 
-## **5. Preguntas frecuentes**
+## **7. Más información**
+
+Para más información puedes ponerte en contacto con su creador o comentar cualquier duda en la sección de `discusiones` de este repositorio. 
+
+Creado por `Albert Valado` usando Java y Github.
 
 
 
