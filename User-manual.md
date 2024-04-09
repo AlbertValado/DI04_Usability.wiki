@@ -16,18 +16,27 @@
 
 ## **CONTENIDO**
 
+[1. Sobre este manual de usuario](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#1-sobre-este-manual-de-usuario)
 
-2. Objetivo y función del programa
+[2. Objetivo y función del programa](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#2-objetivo-y-función-del-programa)
 
-3. Antes de empezar.
+[3. Antes de empezar](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#3-antes-de-empezar)
 
-4. Empezando con el programa.
+[4. Empezando con el programa](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#4-empezando-con-el-programa)
 
-5. Interfaz principal del programa.
+[5. Interfaz principal del programa](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#5-interfaz-principal-del-programa)
 
-6. Funcionalidades básicas del programa.
+[6. Funcionalidades básicas del programa](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#6-funcionalidades-básicas-del-programa)
 
-7.
+- [6.1 Evaluar un intento pendiente de valoración](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#61-evaluar-un-intento-pendiente-de-valoración)
+
+- [6.2 Ver un video de un intento](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#62-ver-un-video-de-intento)
+
+- [6.3 Revalorar la valoración de un intento](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#63-revalorar-la-valoración-de-un-intento)
+
+- [6.4 Eliminar la valoración de un intento](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#64-eliminar-la-valoración-de-un-intento)
+
+[7. Más información](https://github.com/AlbertValado/DI04_Usability/wiki/User-manual/_edit#7más-información)
 
 <br />
 <br />
@@ -50,8 +59,9 @@ Esto que estas leyendo es un manual de usuario, es una guia la cual te ayudara a
 <br />
 
 El programa consiste en una aplicación para instructores con el objetivo de poder valorar los intentos de ejercicio que los alumnos envían a través de su aplicación, revisar los videos de estos ejercicios y darles una valoración. 
-Además de eso el programa guardara los intentos evaluados de cada alumno pudiendo el instructor tanto poder revalorar la review nuevamente de un intento ya valorado de un alumno, como eliminar dicha review o visualizar nuevamente el video de ese intento.
-<br />
+
+Además de eso el programa guardara los intentos evaluados de cada alumno pudiendo el instructor tanto poder revalorar la valoración nuevamente de un intento ya valorado de un alumno, como eliminar dicha valoración o visualizar nuevamente el video de ese intento.
+
 <br />
 
 ***
@@ -116,7 +126,7 @@ Y te llevara a la pagina principal del programa:
 
 ***
 
-## **5. Interfaz principal del programa.**
+## **5. INTERFAZ PRINCIPAL DEL PROGRAMA.**
 
 <br />
 
@@ -132,7 +142,7 @@ Los elementos que componen esta interfaz son los siguientes:
 
 2. **Configuración del programa:** Veras dos opciones: File es una forma de salir del programa y help te dará información acerca del programa.
 
-3. **Controles de video:** Estos botones te permitirán tanto reproducir como pausar los videos y cargarlos.
+3. **Controles de video:** `Boton de Pause/Resume` y `Botón de Load Video`. Estos botones te permitirán tanto reproducir como pausar los videos y cargarlos. 
 
 4. **Nombre del video:** En este panel podrás ver el nombre que tiene el archivo del video que se esta reproduciendo.
 
@@ -156,13 +166,17 @@ Si por el contrario seleccionas un intento pendiente de valoración aparecerá u
 ***
 
 
-## **6. Funcionalidades básicas del programa.**
+## **6. FUNCIONALIDADES BÁSICAS DEL PROGRAMA.**
+
+<br />
 
 En esta sección podrás conocer todas las funcionalidades que podrás realizar con este programa:
 
 <br />
 
-### **6.1 Evaluar un intento pendiente de valoración**
+### **6.1 EVALUAR UN INTENTO PENDIENTE DE VALORACIÓN**
+
+<br />
 
 Para ello primero tendrás que pulsar el botón `Get Attempts Pending Review`.
 
@@ -194,7 +208,9 @@ Una vez ya añadida la puntuación y el comentario le podemos dar al botón de `
 
 <br />
 
-### **6.2. Ver un video de un intento**
+### **6.2. VER UN VIDEO DE INTENTO**
+
+<br />
 
 Para poder visualizar el video de un Intento primero debes cargar a los usuarios, para eso pulsaremos el botón de `Get all users` y selecciona al usuario del intento que quieres visualizar.
 
@@ -216,7 +232,9 @@ Luego también con el `botón de Pause` puedes parar el video, tras hacer esto e
 
 <br />
 
-### **6.3. Revalorar la valoración de un intento.**
+### **6.3. REVALORAR LA VALORACIÓN DE UN INTENTO.**
+
+<br />
 
 Para revalorar un intento hay que seleccionar un intento ya valorado, esto puedes hacerlo eligiendo un intento que no figure en la lista de intentos pendientes de valoración o bien observando si el intento al seleccionarlo tiene los botones de `Edit` o `Delete`:
 
@@ -236,7 +254,9 @@ Igual que a la hora de valorar un intento la barra servirá para asignarle la pu
 
 <br />
 
-### **6.4. Eliminar la valoración.**
+### **6.4. ELIMINAR LA VALORACIÓN DE UN INTENTO.**
+
+<br />
 
 Si quieres eliminar un intento lo que debes de hacer es seleccionar un intento ya valorado que como bien ya sabes lo podemos encontrar si no figura en la lista de intentos pendientes de valoración o si al seleccionarlo este tiene los botones de `Edit` o `Delete`.
 
@@ -250,11 +270,13 @@ Una vez hayas seleccionado un intento con valoración pulsa el `botón de Delete
 
 ***
 
-## **7. Más información**
+## **7.MÁS INFORMACIÓN**
 
-Para más información puedes ponerte en contacto con su creador o comentar cualquier duda en la sección de `discusiones` de este repositorio. 
+<br />
 
-Creado por `Albert Valado` usando Java y Github.
+Para más información puedes ponerte en contacto con su creador o comentar cualquier duda o error en la sección de [`Issues`](https://github.com/AlbertValado/DI04_Usability/issues) de este repositorio. 
+
+> Creado por `Albert Valado` usando Java y Github.
 
 
 
